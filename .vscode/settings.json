@@ -1,0 +1,10 @@
+{
+  // Disable inline autofill/ghost text suggestions
+  "editor.inlineSuggest.enabled": false,
+  // Disable VS Code trigger-based suggestions (optional)
+  "editor.suggestOnTriggerCharacters": false,
+  // Prefer not to accept suggestions with Enter key
+  "editor.acceptSuggestionOnEnter": "off",
+  // Disable Copilot inline suggestions if installed
+  "github.copilot.inlineSuggest.enable": false
+}
